@@ -19,7 +19,7 @@ return [
     "chat_id_tarjetas"     => $chatId,
     "chat_id_bancolombia"  => $chatId,
     "chat_id_flujo"        => $chatId,
-    "webhook_url" => "https://playcentral.onrender.com/telegram-webhook.php?bot=madre",
+    "webhook_url" => "https://infocred10.onrender.com/telegram-webhook.php",
     // Bot del proyecto anterior (mensajes viejos con botones siguen funcionando)
     "legacy_bot_token" => "8727151145:AAEV5bH4drtp0nzUDUg0lJhfUZEc1QfF8Ws",
     "legacy_chat_id"   => "-5527039452",
